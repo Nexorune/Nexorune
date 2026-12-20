@@ -27,7 +27,13 @@
 
 ## Writing / 文章
 
-文章写在微信公众号，索引正在整理。后续会在[个人网站的 Writing 区](https://nexorune.github.io/nexorithium.github.io/#writing)收录原文链接。
+微信公众号「迭元」最近更新
+
+- 2026-12-19 · [AI 正在改变我们使用电脑的方式](https://mp.weixin.qq.com/s/VNVyZ_uJGIFrZEv7lVJh6A)
+- 2026-12-05 · [当 AI 拿到工牌，谁来为它负责](https://mp.weixin.qq.com/s/saLm3ndWFtwJtVgTP3BoBw)
+- 2026-11-23 · [能“玩”的视频：世界模型到底是什么东西](https://mp.weixin.qq.com/s/WGdGRyH4d1SdYh2VAdsGyA)
+
+[在个人网站查看最近 7 篇文章 ↗](https://nexorune.github.io/nexorithium.github.io/#writing)
 
 ## About / 关于
 
